@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Tarun Saini — Android Developer. Crafting production-grade Android apps with Kotlin & Java: MVVM, Clean Architecture, Jetpack Compose, Firebase. Open to new opportunities.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+<title>Tarun Saini | Android Developer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div id="loader"><div class="lt">Tarun Saini</div><div class="ls"><i></i></div></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="index.html"><span class="badge-mark">TS</span> Tarun Saini</a>
+  <ul class="nvl" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="tbtn" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+    <a href="contact.html" class="nh">Hire Me</a>
+    <div class="ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="hc"></canvas>
+  <div class="blob"></div><div class="blob b2"></div>
+  <div class="hi">
+    <div class="ht">
+      <div class="badge fi"><span class="dp"></span> Open to new opportunities</div>
+      <h1 class="fi">Hi, I'm
+<span class="gr">Tarun Saini</span>
+<span id="tw"></span></h1>
+      <p class="hsub fi">Crafting <strong>production-grade Android apps</strong> with Kotlin &amp; Java — from clean architecture and real-time systems to Play Store releases. Building fast, polished, user-loved mobile experiences.</p>
+      <div class="hbs fi">
+        <a href="work.html" class="bp">View My Work →</a>
+        <a href="contact.html" class="bs">✉️ Hire Me</a>
+      </div>
+      <div class="hps fi">
+        <div class="hpl"><b>3+</b> <strong>yrs exp.</strong></div><div class="ps"></div>
+        <div class="hpl"><b>5</b> <strong>Play Store apps</strong></div><div class="ps"></div>
+        <div class="hpl"><b>8+</b> <strong>projects built</strong></div><div class="ps"></div>
+        <div class="hpl"><b>8.12</b> <strong>CGPA</strong></div>
+      </div>
+    </div>
+    <div class="pw fi">
+      <div class="ph">
+        <div class="phn"></div>
+        <div class="phs"><img src="images/happytask/shot1.webp" alt="HappyTask app screenshot"></div>
+        <div class="phcap">HappyTask · live on Play Store</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABILITY CARD -->
+<section id="card">
+  <canvas id="cc"></canvas>
+  <div class="blob"></div>
+  <p class="sl fi" style="justify-content:center">About Me</p>
+  <h2 class="st fi" style="text-align:center">Meet the <span class="gr">Ability Card</span></h2>
+  <div class="card-wrap">
+    <div class="card-stage fi" id="cardStage">
+      <div class="card" id="card3d">
+        <div class="card-inner" id="cardInner">
+          <div class="face front">
+            <span class="tag">✦ Ability Card</span>
+            <h3>TARUN SAINI</h3>
+            <p class="role">Android Developer · Kotlin &amp; Java</p>
+            <div class="bars" id="bars">
+              <div class="bar"><span class="n">Kotlin</span><div class="trk"><div class="fill" data-w="92"></div></div><span class="v">92</span></div>
+              <div class="bar"><span class="n">MVVM</span><div class="trk"><div class="fill" data-w="90"></div></div><span class="v">90</span></div>
+              <div class="bar"><span class="n">Firebase</span><div class="trk"><div class="fill" data-w="88"></div></div><span class="v">88</span></div>
+              <div class="bar"><span class="n">Compose</span><div class="trk"><div class="fill" data-w="85"></div></div><span class="v">85</span></div>
+              <div class="bar"><span class="n">Java</span><div class="trk"><div class="fill" data-w="82"></div></div><span class="v">82</span></div>
+            </div>
+            <p class="foot">Skill proficiency · 2026</p>
+          </div>
+          <div class="face back">
+            <span class="tag">✦ Highlights</span>
+            <h3>At a glance</h3>
+            <div class="back-list">
+              <div class="back-item"><span class="bi">⏳</span><div><div class="bt">3+ Years</div><div class="bd">Professional Android development</div></div></div>
+              <div class="back-item"><span class="bi">🚀</span><div><div class="bt">3 Play Store Apps</div><div class="bd">Shipped end-to-end, live to users</div></div></div>
+              <div class="back-item"><span class="bi">⚡</span><div><div class="bt">90% Lower Latency</div><div class="bd">WebSocket notifications vs polling</div></div></div>
+              <div class="back-item"><span class="bi">🎯</span><div><div class="bt">99% Background Reliability</div><div class="bd">WorkManager-powered tasks</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="card-hint fi">Hover to tilt · <kbd>Drag</kbd> to rotate · <kbd>Double-click</kbd> or <kbd>F</kbd> to flip</p>
+  </div>
+</section>
+
+<!-- FEATURED WORK (data-driven from projects-data.js) -->
+<section id="featured">
+  <p class="sl fi">Selected Work</p>
+  <h2 class="st fi">Featured <span class="gr">Projects</span></h2>
+  <div class="pg" id="featuredGrid"></div>
+  <div style="text-align:center;margin-top:2.8rem" class="fi">
+    <a href="work.html" class="bs">Explore all projects →</a>
+  </div>
+</section>
+
+<!-- ABOUT TEASER -->
+<section id="about-teaser">
+  <div class="ag">
+    <div>
+      <p class="sl fi">The Story</p>
+      <h2 class="st fi">A developer who ships, <span class="gr">not just codes</span></h2>
+    </div>
+    <div>
+      <p class="ap fi">I'm a passionate <strong>Android Developer</strong> based in Chandigarh with <em>3+ years</em> of professional experience shipping production Android apps. Core stack: Kotlin &amp; Java, with deep expertise in MVVM, Clean Architecture, and Jetpack components.</p>
+      <p class="ap fi">At <strong>i-Next Web Technology</strong>, I've shipped HappyTask, BaOui, and Hebrew Theme App to the Play Store — owning the full cycle from architecture decisions to Play Console release tracks. I collaborate closely with iOS &amp; backend teams and handle direct <strong>client communication</strong>.</p>
+      <p class="ap fi">CS graduate with a <strong>CGPA of 8.12</strong>, strong foundations in DSA, OOP, and systems. I care about clean code, great UX, and building things users actually love.</p>
+      <div class="fi" style="margin-top:1rem">
+        <a href="about.html" class="bs">Read my full story →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECENT EXPERIENCE -->
+<section id="experience-teaser">
+  <p class="sl fi">Recent Journey</p>
+  <h2 class="st fi">Where I've <span class="gr">Worked</span></h2>
+  <div class="tl">
+    <div class="tli fi">
+      <div class="tld"></div>
+      <div class="tlp">May 2024 – Present · 2.5+ Years</div>
+      <div class="tlr">Android Developer</div>
+      <div class="tlc">i-Next Web Technology · Chandigarh, India</div>
+      <ul class="tls">
+        <li>Engineered and shipped <strong>HappyTask</strong> to Play Store — <strong>40% faster booking completion</strong> via optimized API pipelines and UI flow redesign</li>
+        <li>Built <strong>WebSocket notification system</strong> cutting alert latency 90% vs polling; CI/CD pipelines cut release time <strong>35%</strong></li>
+      </ul>
+    </div>
+    <div class="tli fi">
+      <div class="tld"></div>
+      <div class="tlp">Sep 2023 – Mar 2024 · 7 Months</div>
+      <div class="tlr">Junior Android Developer</div>
+      <div class="tlc">Matrid Technology · India</div>
+      <ul class="tls">
+        <li>Streamlined <strong>Firebase Authentication</strong> improving login success rate by <strong>25%</strong></li>
+        <li>Introduced <strong>Kotlin Coroutines</strong> eliminating memory leaks across 10+ modules</li>
+      </ul>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2.8rem" class="fi">
+    <a href="about.html" class="bs">See full experience &amp; skills →</a>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band fi">
+  <h2>Need an Android app built?</h2>
+  <p>Full-time roles, contract work, or a project to discuss — tell me what you need and I'll get back to you within a day.</p>
+  <a href="contact.html" class="bp">Let's Work Together →</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fl">Tarun Saini.</div>
+  <div class="ft">Android Developer · Chandigarh, India · Local time <b id="clock">--:--</b></div>
+  <div class="fss">
+    <a href="mailto:tarun1235saini@gmail.com" class="fs" title="Email">📧</a>
+    <a href="https://linkedin.com/in/tarun-108sr99" target="_blank" rel="noopener" class="fs" title="LinkedIn">💼</a>
+    <a href="https://github.com/Tarun00108" target="_blank" rel="noopener" class="fs" title="GitHub">🐙</a>
+  </div>
+</footer>
+
+<button class="stt" id="stt" onclick="scrollTop()">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="data/projects-data.js"></script>
+<script src="js/theme-logos.js"></script>
+<script src="js/project-cards.js"></script>
+<script src="js/main.js"></script>
+<script src="js/lamp.js"></script>
+<script src="js/device-shadow.js"></script>
+<script>
+  // render featured projects (top 3) + activate reveals
+  window.addEventListener('DOMContentLoaded', function () {
+    ProjectCards.renderInto('#featuredGrid', 3);
+    // re-observe newly injected .fi nodes
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.fi:not(.on)').forEach(function (el) { io.observe(el); });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="HappyTask — real-time service booking platform for Android, engineered by Tarun Saini. WebSocket notifications 90% faster than polling, deep linking, role-based auth.">
+<meta http-equiv="refresh" content="0; url=project.html?id=happytask">
+<script>window.location.replace('project.html?id=happytask');</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+<title>HappyTask | Tarun Saini — Android Developer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div id="loader"><div class="lt">Tarun Saini</div><div class="ls"><i></i></div></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="index.html"><span class="badge-mark">TS</span> Tarun Saini</a>
+  <ul class="nvl" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="tbtn" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+    <a href="contact.html" class="nh">Hire Me</a>
+    <div class="ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- CASE STUDY HERO -->
+<section class="cs-hero">
+  <div class="blob"></div>
+  <a class="breadcrumb fi" href="work.html">Work / HappyTask</a>
+  <div class="cs-top">
+    <div class="cs-icon fi"><img src="images/happytask/icon.webp" alt="HappyTask icon"></div>
+    <div>
+      <h1 class="cs-h1 fi">HappyTask<small>Service booking platform · Android · Play Store</small></h1>
+    </div>
+  </div>
+  <p class="cs-sub fi">Real-time service booking with 15+ categories — where WebSocket notifications are 90% faster than polling, and deep linking lets third-party apps navigate straight into the right screen with role-based authorization.</p>
+  <div class="cs-cta fi">
+    <a href="https://play.google.com/store/apps/details?id=com.ht.happytask" target="_blank" rel="noopener" class="bp">▶ View on Play Store</a>
+    <a href="contact.html" class="bs">Discuss a similar project</a>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <p class="sl fi">Screenshots</p>
+  <h2 class="st fi">The app, <span class="gr">in action</span></h2>
+  <div class="gallery">
+    <div class="gshot fi"><img src="images/happytask/shot1.webp" alt="HappyTask screenshot 1"><div class="gcap">Browse &amp; book service providers</div></div>
+    <div class="gshot fi"><img src="images/happytask/shot2.webp" alt="HappyTask screenshot 2"><div class="gcap">Real-time task progress</div></div>
+    <div class="gshot fi"><img src="images/happytask/shot5.webp" alt="HappyTask screenshot 3"><div class="gcap">Secure messaging with providers</div></div>
+    <div class="gshot fi"><img src="images/happytask/shot6.webp" alt="HappyTask screenshot 4"><div class="gcap">Track every booking end to end</div></div>
+  </div>
+</section>
+
+<!-- OVERVIEW + METRICS -->
+<section style="background:var(--bg2)">
+  <div class="cs-grid">
+    <div class="cs-text">
+      <p class="sl fi">The Build</p>
+      <h2 class="st fi">Real-time, <span class="gr">from the first screen</span></h2>
+      <p class="fi">HappyTask is a service booking platform where users hire trusted providers across <strong>15+ service categories</strong>. I engineered the Android app end to end — from the booking flow and chat to the background notification system that keeps users informed in real time.</p>
+      <p class="fi">The core engineering challenge was <strong>real-time delivery</strong>: instead of polling the server every few seconds, I built a WebSocket notification system that pushes updates instantly — cutting alert latency by <strong>90%</strong> compared to the previous polling approach.</p>
+      <p class="fi">A deep-linking layer lets third-party navigation open specific service screens directly, protected by <strong>role-based authorization</strong> — so providers and customers each see only what they're allowed to access.</p>
+    </div>
+    <div>
+      <p class="sl fi">Results</p>
+      <h2 class="st fi" style="font-size:2rem">By the <span class="gr">numbers</span></h2>
+      <div class="metrics">
+        <div class="metric fi"><div class="n gr">15+</div><div class="l">Service categories</div></div>
+        <div class="metric fi"><div class="n gr">90%</div><div class="l">Faster notifications</div></div>
+        <div class="metric fi"><div class="n gr">40%</div><div class="l">Faster booking completion</div></div>
+        <div class="metric fi"><div class="n gr">100+</div><div class="l">Downloads</div></div>
+      </div>
+      <p class="fi" style="color:var(--mut);font-size:.88rem;line-height:1.7">Optimized API pipelines and a redesigned UI flow drove a <strong style="color:var(--bronze)">40% faster booking completion</strong> rate, while the WebSocket layer removed the latency users previously felt between an action and its confirmation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section>
+  <p class="sl fi">Built With</p>
+  <h2 class="st fi">Tech <span class="gr">Stack</span></h2>
+  <div class="skb fi"><p class="skc">Architecture</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">🏗️ MVVM</span>
+    <span class="skt" style="--hc:var(--bronze)">🧼 Clean Architecture</span>
+    <span class="skt" style="--hc:var(--bronze)">📦 Repository Pattern</span>
+    <span class="skt" style="--hc:var(--bronze)">💉 Dagger Hilt</span>
+  </div></div>
+  <div class="skb fi"><p class="skc">Languages &amp; Components</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">🟣 Kotlin</span>
+    <span class="skt" style="--hc:var(--bronze)">☕ Java</span>
+    <span class="skt" style="--hc:var(--bronze)">👁️ ViewModel / LiveData</span>
+    <span class="skt" style="--hc:var(--bronze)">🔄 Coroutines &amp; Flow</span>
+    <span class="skt" style="--hc:var(--bronze)">📱 Material3</span>
+  </div></div>
+  <div class="skb fi"><p class="skc">Services</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">🔥 Firebase</span>
+    <span class="skt" style="--hc:var(--bronze)">🔌 WebSockets</span>
+    <span class="skt" style="--hc:var(--bronze)">🔗 Deep Linking</span>
+    <span class="skt" style="--hc:var(--bronze)">🗺️ Google Maps</span>
+    <span class="skt" style="--hc:var(--bronze)">🔒 Role-based Auth</span>
+  </div></div>
+</section>
+
+<!-- NEXT PROJECT -->
+<section style="padding-top:0">
+  <a href="baoui.html" class="cs-next fi">
+    <div>
+      <div class="nt">Next project</div>
+      <div class="nl">BaOui — offline-first language learning across 30+ languages</div>
+    </div>
+    <span class="bp">Continue →</span>
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fl">Tarun Saini.</div>
+  <div class="ft">Android Developer · Chandigarh, India · Local time <b id="clock">--:--</b></div>
+  <div class="fss">
+    <a href="mailto:tarun1235saini@gmail.com" class="fs" title="Email">📧</a>
+    <a href="https://linkedin.com/in/tarun-108sr99" target="_blank" rel="noopener" class="fs" title="LinkedIn">💼</a>
+    <a href="https://github.com/Tarun00108" target="_blank" rel="noopener" class="fs" title="GitHub">🐙</a>
+  </div>
+</footer>
+
+<button class="stt" id="stt" onclick="scrollTop()">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- LIGHTBOX -->
+<div id="lb">
+  <button class="close" onclick="document.getElementById('lb').classList.remove('on');document.body.style.overflow=''">✕</button>
+  <button class="nav-btn prev">‹</button>
+  <img src="" alt="Screenshot">
+  <button class="nav-btn next">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

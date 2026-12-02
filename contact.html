@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Contact Tarun Saini — Android Developer. Full-time roles, contract work, or project discussions. Available remote-first, worldwide.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+<title>Contact | Tarun Saini — Android Developer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div id="loader"><div class="lt">Tarun Saini</div><div class="ls"><i></i></div></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="index.html"><span class="badge-mark">TS</span> Tarun Saini</a>
+  <ul class="nvl" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="tbtn" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+    <a href="mailto:tarun1235saini@gmail.com" class="nh">Hire Me</a>
+    <div class="ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="pagehero">
+  <div class="blob" style="width:480px;height:480px;background:var(--bronze);top:-160px;right:-120px"></div>
+  <a class="breadcrumb fi" href="index.html">Home / Contact</a>
+  <p class="sl fi">Get In Touch</p>
+  <h1 class="st fi" style="margin-bottom:1rem">Let's <span class="gr">Work Together</span></h1>
+  <p class="hsub fi" style="max-width:560px">Full-time roles, contract work, or just want to geek out about Android — I'd love to hear from you. Based in Chandigarh, open to remote or relocation.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:2rem">
+  <div class="cg">
+    <div class="cl fi">
+      <h3>Open to opportunities 🚀</h3>
+      <p>I'm available for freelance work: apps, interfaces and mobile experiences. Tell me what you need and I'll get back to you within a day.</p>
+      <div class="cls">
+        <a href="mailto:tarun1235saini@gmail.com" class="ck" style="--lc:var(--bronze)"><span class="ci">📧</span><div class="clt"><span class="cll">Email</span><span class="clv">tarun1235saini@gmail.com</span></div></a>
+        <a href="https://linkedin.com/in/tarun-108sr99" target="_blank" rel="noopener" class="ck" style="--lc:#0A66C2"><span class="ci">💼</span><div class="clt"><span class="cll">LinkedIn</span><span class="clv">linkedin.com/in/tarun-108sr99</span></div></a>
+        <a href="https://github.com/Tarun00108" target="_blank" rel="noopener" class="ck" style="--lc:var(--bronze)"><span class="ci">🐙</span><div class="clt"><span class="cll">GitHub</span><span class="clv">github.com/Tarun00108</span></div></a>
+        <a href="resume.html" class="ck" style="--lc:var(--copper)"><span class="ci">📄</span><div class="clt"><span class="cll">Resume</span><span class="clv">View / Download PDF</span></div></a>
+      </div>
+      <p class="fi" style="margin-top:2rem;font-size:.8rem;color:var(--mut2);letter-spacing:.04em">📍 Chandigarh, India · Available remote-first, worldwide</p>
+    </div>
+    <div class="cf fi">
+      <h3>Send me a message 💬</h3>
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="fr2">
+          <div class="fg"><label class="fll">Name</label><input class="fin" type="text" id="fname" name="name" required placeholder="Jane Smith"></div>
+          <div class="fg"><label class="fll">Email</label><input class="fin" type="email" id="femail" name="email" required placeholder="jane@company.com"></div>
+        </div>
+        <div class="fg"><label class="fll">Subject</label><input class="fin" type="text" id="fsubject" name="subject" required placeholder="Android Developer Role at..."></div>
+        <div class="fg"><label class="fll">Message</label><textarea class="fta" id="fmessage" name="message" required placeholder="Hi Tarun, I'd love to discuss..."></textarea></div>
+        <button type="submit" class="sb" id="submitBtn">Send Message ✉️</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fl">Tarun Saini.</div>
+  <div class="ft">Android Developer · Chandigarh, India · Local time <b id="clock">--:--</b></div>
+  <div class="fss">
+    <a href="mailto:tarun1235saini@gmail.com" class="fs" title="Email">📧</a>
+    <a href="https://linkedin.com/in/tarun-108sr99" target="_blank" rel="noopener" class="fs" title="LinkedIn">💼</a>
+    <a href="https://github.com/Tarun00108" target="_blank" rel="noopener" class="fs" title="GitHub">🐙</a>
+  </div>
+</footer>
+
+<button class="stt" id="stt" onclick="scrollTop()">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+<script src="js/lamp.js"></script>
+<script src="js/device-shadow.js"></script>
+</body>
+</html>

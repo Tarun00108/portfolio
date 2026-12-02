@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="AlarmManager — open-source background-first alarm app by Tarun Saini. Persists through app kills and device reboots via BootCompletedReceiver + WorkManager, full Android 12-14 permission support.">
+<meta http-equiv="refresh" content="0; url=project.html?id=alarmmanager">
+<script>window.location.replace('project.html?id=alarmmanager');</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+<title>AlarmManager | Tarun Saini — Android Developer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div id="loader"><div class="lt">Tarun Saini</div><div class="ls"><i></i></div></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="index.html"><span class="badge-mark">TS</span> Tarun Saini</a>
+  <ul class="nvl" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="tbtn" onclick="toggleTheme()" title="Toggle theme">🌓</button>
+    <a href="contact.html" class="nh">Hire Me</a>
+    <div class="ham" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- CASE STUDY HERO -->
+<section class="cs-hero">
+  <div class="blob"></div>
+  <a class="breadcrumb fi" href="work.html">Work / AlarmManager</a>
+  <div class="cs-top">
+    <div class="cs-icon fi">⏰</div>
+    <div>
+      <h1 class="cs-h1 fi">AlarmManager<small>Open-source alarm app · Android · GitHub</small></h1>
+    </div>
+  </div>
+  <p class="cs-sub fi">A background-first alarm app built with Kotlin &amp; XML — schedules exact alarms that survive app kills and device reboots, with full Android 12/13/14 permission handling and Dagger Hilt architecture.</p>
+  <div class="cs-cta fi">
+    <a href="https://github.com/Tarun00108/AlarmManager.git" target="_blank" rel="noopener" class="bp">⭐ View on GitHub</a>
+    <a href="contact.html" class="bs">Discuss a similar project</a>
+  </div>
+</section>
+
+<!-- GALLERY (designed mockups — repo has no screenshots) -->
+<section>
+  <p class="sl fi">The Interface</p>
+  <h2 class="st fi">Exact scheduling, <span class="gr">built to persist</span></h2>
+  <div class="gallery">
+    <div class="gshot fi" style="padding:2rem;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.6rem;min-height:260px">
+      <div class="clock-ring" style="width:130px;height:130px"><i></i></div>
+      <div class="clock-time">06:30</div>
+      <div class="clock-date">Monday · Alarm set</div>
+    </div>
+    <div class="gshot fi" style="padding:1.6rem;min-height:260px;display:flex;flex-direction:column;gap:.7rem;justify-content:center">
+      <div class="mc" style="display:flex;align-items:center;gap:.8rem"><div style="width:26px;height:26px;border-radius:8px;background:var(--grad);flex-shrink:0"></div><div style="flex:1"><div class="ml" style="background:var(--bronze);width:55%"></div><div class="ml" style="width:40%"></div></div></div>
+      <div class="mc" style="display:flex;align-items:center;gap:.8rem"><div style="width:26px;height:26px;border-radius:8px;background:var(--grad);opacity:.6;flex-shrink:0"></div><div style="flex:1"><div class="ml" style="width:65%"></div><div class="ml" style="width:35%"></div></div></div>
+      <div class="mc" style="display:flex;align-items:center;gap:.8rem"><div style="width:26px;height:26px;border-radius:8px;background:var(--grad);opacity:.4;flex-shrink:0"></div><div style="flex:1"><div class="ml" style="width:48%"></div><div class="ml" style="width:55%"></div></div></div>
+      <div style="font-size:.68rem;color:var(--mut2);text-align:center;letter-spacing:.08em;margin-top:.4rem">3 alarms · all active</div>
+    </div>
+    <div class="gshot fi" style="padding:2rem;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.8rem;min-height:260px">
+      <div style="font-size:2.4rem">🔔</div>
+      <div class="clock-time" style="font-size:1.2rem">Full-screen intent notification</div>
+      <div class="clock-date" style="max-width:220px">Wakes the device screen with actionable dismiss controls — even when the app is killed.</div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW + METRICS -->
+<section style="background:var(--bg2)">
+  <div class="cs-grid">
+    <div class="cs-text">
+      <p class="sl fi">The Build</p>
+      <h2 class="st fi">Background-first, <span class="gr">by design</span></h2>
+      <p class="fi">The hardest problem in alarm apps isn't the clock — it's persistence. Standard alarms die when the app is killed or the device reboots. AlarmManager solves this with a <strong>background-first architecture</strong>: a <strong>BootCompletedReceiver</strong> and <strong>WorkManager</strong> read the alarm schedule from the Room database after every reboot and re-schedule every active alarm automatically.</p>
+      <p class="fi">Alarms trigger exactly on time through a <strong>ForegroundService</strong> that plays media and shows notifications, so the Android OS can't kill the process mid-ring. Full-screen intent notifications wake the device screen and offer actionable dismiss controls.</p>
+      <p class="fi">Permission handling is tailored per Android version — <strong>SCHEDULE_EXACT_ALARM</strong> on Android 12, <strong>POST_NOTIFICATIONS</strong> on 13, and <strong>FOREGROUND_SERVICE_SPECIAL_USE</strong> on 14 — with graceful, guided runtime requests and a clean empty state.</p>
+    </div>
+    <div>
+      <p class="sl fi">Results</p>
+      <h2 class="st fi" style="font-size:2rem">By the <span class="gr">numbers</span></h2>
+      <div class="metrics">
+        <div class="metric fi"><div class="n gr">100%</div><div class="l">Reboot persistence</div></div>
+        <div class="metric fi"><div class="n gr">12–14</div><div class="l">Android versions supported</div></div>
+        <div class="metric fi"><div class="n gr">✦</div><div class="l">Open source · MIT-ready</div></div>
+        <div class="metric fi"><div class="n gr">0</div><div class="l">Missed alarms after kill</div></div>
+      </div>
+      <p class="fi" style="color:var(--mut);font-size:.88rem;line-height:1.7">A modular, testable codebase with <strong style="color:var(--bronze)">Dagger Hilt</strong> dependency injection — every alarm survives what would normally kill it: app swipes, memory pressure, and device reboots.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section>
+  <p class="sl fi">Built With</p>
+  <h2 class="st fi">Tech <span class="gr">Stack</span></h2>
+  <div class="skb fi"><p class="skc">Architecture</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">🏗️ MVVM</span>
+    <span class="skt" style="--hc:var(--bronze)">📦 Repository Pattern</span>
+    <span class="skt" style="--hc:var(--bronze)">💉 Dagger Hilt</span>
+  </div></div>
+  <div class="skb fi"><p class="skc">Languages &amp; UI</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">🟣 Kotlin</span>
+    <span class="skt" style="--hc:var(--bronze)">🏷️ XML + ViewBinding</span>
+    <span class="skt" style="--hc:var(--bronze)">📱 Material3</span>
+    <span class="skt" style="--hc:var(--bronze)">🔄 Coroutines &amp; LiveData</span>
+  </div></div>
+  <div class="skb fi"><p class="skc">Background &amp; Storage</p><div class="skr">
+    <span class="skt" style="--hc:var(--bronze)">⏰ AlarmManager</span>
+    <span class="skt" style="--hc:var(--bronze)">⚙️ WorkManager</span>
+    <span class="skt" style="--hc:var(--bronze)">🔔 ForegroundService</span>
+    <span class="skt" style="--hc:var(--bronze)">📡 BroadcastReceiver</span>
+    <span class="skt" style="--hc:var(--bronze)">💾 Room (SQLite)</span>
+  </div></div>
+</section>
+
+<!-- NEXT PROJECT -->
+<section style="padding-top:0">
+  <a href="about.html" class="cs-next fi">
+    <div>
+      <div class="nt">Next up</div>
+      <div class="nl">The full story — skills, experience and the people behind the work</div>
+    </div>
+    <span class="bp">Continue →</span>
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fl">Tarun Saini.</div>
+  <div class="ft">Android Developer · Chandigarh, India · Local time <b id="clock">--:--</b></div>
+  <div class="fss">
+    <a href="mailto:tarun1235saini@gmail.com" class="fs" title="Email">📧</a>
+    <a href="https://linkedin.com/in/tarun-108sr99" target="_blank" rel="noopener" class="fs" title="LinkedIn">💼</a>
+    <a href="https://github.com/Tarun00108" target="_blank" rel="noopener" class="fs" title="GitHub">🐙</a>
+  </div>
+</footer>
+
+<button class="stt" id="stt" onclick="scrollTop()">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
