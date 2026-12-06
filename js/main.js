@@ -288,7 +288,7 @@ function toggleResume(){
   const ph     = document.getElementById('resPlaceholder');
   const btn    = document.getElementById('previewBtn');
   const iframe = document.getElementById('resIframe');
-  const embedURL = 'https://drive.google.com/file/d/1ecL4-oEZlnMR2773LmV0BgleCStTcYaS/preview';
+  const embedURL = 'https://drive.google.com/file/d/1NBHRzhX8WbF6IHhTvTDF8MOpcTnyDWhe/preview';
   if(!wrap) return;
   if(wrap.classList.contains('on')){
     wrap.classList.remove('on');
